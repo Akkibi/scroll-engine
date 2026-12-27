@@ -1,0 +1,25 @@
+{
+  "name": "@akkibi/scroll",
+  "version": "1.0.0",
+  "description": "Lenis-like smooth scroll engine: wheel notches, trackpad inertia, touch fling, keyboard, overscroll, tracker, pin, horizontal strip",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist", "src"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./fling": { "types": "./dist/fling.d.ts", "default": "./dist/fling.js" },
+    "./wheel": { "types": "./dist/wheel.d.ts", "default": "./dist/wheel.js" },
+    "./settings": { "types": "./dist/settings.d.ts", "default": "./dist/settings.js" },
+    "./track": { "types": "./dist/track.d.ts", "default": "./dist/track.js" },
+    "./pin": { "types": "./dist/pin.d.ts", "default": "./dist/pin.js" },
+    "./strip": { "types": "./dist/strip.d.ts", "default": "./dist/strip.js" }
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "type-check": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
