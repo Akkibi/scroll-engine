@@ -5,19 +5,44 @@
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
-  "files": ["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-    "./fling": { "types": "./dist/fling.d.ts", "default": "./dist/fling.js" },
-    "./wheel": { "types": "./dist/wheel.d.ts", "default": "./dist/wheel.js" },
-    "./settings": { "types": "./dist/settings.d.ts", "default": "./dist/settings.js" },
-    "./track": { "types": "./dist/track.d.ts", "default": "./dist/track.js" },
-    "./pin": { "types": "./dist/pin.d.ts", "default": "./dist/pin.js" },
-    "./strip": { "types": "./dist/strip.d.ts", "default": "./dist/strip.js" }
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./fling": {
+      "types": "./dist/fling.d.ts",
+      "default": "./dist/fling.js"
+    },
+    "./wheel": {
+      "types": "./dist/wheel.d.ts",
+      "default": "./dist/wheel.js"
+    },
+    "./settings": {
+      "types": "./dist/settings.d.ts",
+      "default": "./dist/settings.js"
+    },
+    "./track": {
+      "types": "./dist/track.d.ts",
+      "default": "./dist/track.js"
+    },
+    "./pin": {
+      "types": "./dist/pin.d.ts",
+      "default": "./dist/pin.js"
+    },
+    "./strip": {
+      "types": "./dist/strip.d.ts",
+      "default": "./dist/strip.js"
+    }
   },
   "scripts": {
     "build": "tsc -p .",
-    "type-check": "tsc -p . --noEmit"
+    "type-check": "tsc -p . --noEmit",
+    "release": "bash scripts/release.sh"
   },
   "devDependencies": {
     "typescript": "^5.9.0"

@@ -9,6 +9,7 @@
 ## Commands
 - `yarn build`: `tsc` to `dist/` (committed, consumers install from git)
 - `yarn type-check`
+- `yarn release [patch|minor|major] [--dry] [--no-push]`: build, tag, push, then bump every project in `consumers.local` (see docs/release.md)
 
 ## Notes
 - Public repo: no client names, private project details or local paths in code or docs.
